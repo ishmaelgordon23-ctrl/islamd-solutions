@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Customer Registration</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
+</head>
+
+<body>
+
+<header>
+    <h1>Customer Registration</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="register.html">Register</a>
+        <a href="services.html">Services</a>
+        <a href="faq.html">FAQ</a>
+    </nav>
+</header>
+
+<main>
+
+<form onsubmit="return registerForm()">
+
+<input type="text" id="fname" placeholder="First Name">
+<br><br>
+
+<input type="text" id="lname" placeholder="Last Name">
+<br><br>
+
+<label>Date of Birth</label>
+<input type="date" id="dob">
+<br><br>
+
+<label>Preferred Contact Date</label>
+<input type="date" id="contactdate">
+<br><br>
+
+<select id="gender">
+    <option>Male</option>
+    <option>Female</option>
+</select>
+
+<br><br>
+
+<input type="email" id="email" placeholder="Email">
+<br><br>
+
+<input type="text" id="address" placeholder="Address">
+<br><br>
+
+<input type="text" id="phone" placeholder="Contact Number">
+<br><br>
+
+<select id="branch">
+    <option>Kingston</option>
+    <option>Spanish Town</option>
+    <option>Portmore</option>
+</select>
+
+<br><br>
+
+<input type="submit" value="Register">
+
+</form>
+
+<p id="result"></p>
+
+</main>
+
+<footer>
+    <p>Island Tech Solutions 2026</p>
+</footer>
+
+</body>
+</html>
